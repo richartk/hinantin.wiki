@@ -1,5 +1,5 @@
-Qhichwa
-Qhapaq rap'i http://hinantin.com
+# Qhichwa
+## Qhapaq rap'i http://hinantin.com
 
 Tukuy-imaymana-kaq simi procesamientop tecnologían qukusqa Peru suyu indígena simikunaman
 
